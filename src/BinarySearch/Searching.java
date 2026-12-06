@@ -4,6 +4,7 @@ public class Searching {
 	Searching(){}
 	public static boolean binSearch(int[] arr, int num) {
 		int n = arr.length;
+		
 		if(n<=1) {
 			return n==1 && arr[0]==num;
 		}
